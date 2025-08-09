@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Redirecionador com Timer",
+  "version": "1.0",
+  "description": "Redireciona links para uma página com um contador antes de continuar.",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
